@@ -1,0 +1,10 @@
+# Python venv
+.venv/
+
+# Environment variables
+.env
+
+# Outputs
+enriched.csv
+__pycache__/
+*.pyc

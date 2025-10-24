@@ -1,0 +1,6 @@
+Organization,First Name,Last Name,Email Address,Phone,State,Zip Code,Product Cloud,Primary Line of Business,Product of Interest,Demo Date,Demo Time,Demo Time Zone,Lead Details URL
+Northwind Analytics,Priya,Patel,priya.patel@northwind.example,4155550123,CA,94107,Claims,Physician,Claims Management Pro,2025-11-05,10:30,America/Los_Angeles,https://example.com/salesforce/lead/1001
+Orion Health Partners,Miguel,Lopez,miguel.lopez@orionhp.test,3125550198,IL,60601,Claims,Physician Group,Claims Management Pro,2025-11-06,11:00,America/Chicago,https://example.com/salesforce/lead/1002
+Evergreen Pediatrics,Emma,Johnson,emma@evergreenpeds.example,2065550144,WA,98101,Care Management,Pediatrics,Risk Adjustment Suite,2025-11-07,09:00,America/Los_Angeles,https://example.com/salesforce/lead/1003
+Blue Harbor Dental,Noah,Kim,noah.kim@blueharbordental.test,6175550167,MA,02108,Claims,Dental,Revenue Integrity,2025-11-08,13:15,America/New_York,https://example.com/salesforce/lead/1004
+Silverline Cardiology,Aisha,Khan,aisha.khan@silverlinecardio.example,7135550182,TX,77002,Claims,Cardiology,Claims Management Pro,2025-11-09,14:45,America/Chicago,https://example.com/salesforce/lead/1005
